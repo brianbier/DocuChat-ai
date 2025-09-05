@@ -48,6 +48,15 @@ The goal is to provide a clear, educational implementation that shows how these 
 - **AI Integration**: OpenAI/IBM watsonx for chat and embeddings
 - **Vector Storage**: Pinecone for document embeddings and similarity search
 
+**Manual RAG**
+![Manual](./screenshots/Manual-Rag-Architecture.png)
+
+#### VS 
+
+**RAG with Langchain**
+![Manual](./screenshots/RAG-with-langchain.png)
+
+
 ## Getting Started
 
 ### Prerequisites
